@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deetya/593/E</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .instruction {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+        }
+        
+        img {
+            display: block;
+            margin: 20px auto;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive Image Map</h1>
+        
+        <div class="instruction">
+            <p><strong>Instructions:</strong> Click on different areas of the workspace image below:</p>
+            <ul>
+                <li>Click on the <strong>Computer</strong> to visit Google</li>
+                <li>Click on the <strong>Phone</strong> to open a local HTML page</li>
+                <li>Click on the <strong>Coffee Cup</strong> to visit Maharashtra Board website</li>
+            </ul>
+        </div>
+        
+        <img src="images/workspace.jpg" alt="Workspace" usemap="#workmap" width="600" height="450">
+        
+        <map name="workmap">
+            <area shape="rect" coords="50,60,320,400" alt="Computer" href="https://www.google.com" title="Click to visit Google">
+            <area shape="rect" coords="340,200,400,300" alt="Phone" href="page2.html" title="Click to open local page">
+            <area shape="circle" coords="480,350,60" alt="Coffee Cup" href="https://mahahsscboard.in" title="Click to visit Maharashtra Board">
+        </map>
+        
+        <div class="instruction" style="margin-top: 30px;">
+            <p><strong>Note:</strong> This demonstration shows how HTML image maps can create clickable regions on a single image, making it interactive without JavaScript.</p>
+        </div>
+    </div>
+</body>
+</html>

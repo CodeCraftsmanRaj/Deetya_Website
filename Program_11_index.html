@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deetya/593/E</title>
+    <link rel="stylesheet" type="text/css" href="travel-style.css">
+</head>
+<body>
+    <div class="page-container">
+        <h1>✈️ Travel Booking System</h1>
+        
+        <form action="confirmation.html" method="post">
+            <table>
+                <tr>
+                    <td><label for="name">Traveler Name:</label></td>
+                    <td><input type="text" id="name" name="travelername" placeholder="Enter full name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="date">Travel Date:</label></td>
+                    <td><input type="date" id="date" name="traveldate" required></td>
+                </tr>
+                <tr>
+                    <td><label for="from">From City:</label></td>
+                    <td>
+                        <select id="from" name="fromcity" required>
+                            <option value="">Select City</option>
+                            <option value="mumbai">Mumbai</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="bangalore">Bangalore</option>
+                            <option value="kolkata">Kolkata</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="to">To City:</label></td>
+                    <td>
+                        <select id="to" name="tocity" required>
+                            <option value="">Select City</option>
+                            <option value="mumbai">Mumbai</option>
+                            <option value="delhi">Delhi</option>
+                            <option value="bangalore">Bangalore</option>
+                            <option value="kolkata">Kolkata</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="phone">Contact Number:</label></td>
+                    <td><input type="tel" id="phone" name="phonenumber" placeholder="Enter 10-digit number" pattern="[0-9]{10}" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email Address:</label></td>
+                    <td><input type="email" id="email" name="emailaddress" placeholder="Enter email" required></td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="button-cell">
+                        <button type="submit" class="submit-btn">Book Now</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

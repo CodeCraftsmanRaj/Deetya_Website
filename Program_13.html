@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Deetya/593/E</title>
+
+    <style>
+
+        body {
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+            background-color: #f0f0f0;
+
+            text-align: center;
+
+            padding: 50px;
+
+        }
+
+        
+
+        .audio-container {
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 15px;
+
+            display: inline-block;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+        }
+
+        
+
+        h1 {
+
+            color: #6c5ce7;
+
+        }
+
+        
+
+        p {
+
+            color: #555;
+
+            font-size: 18px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="audio-container">
+
+        <h1>🎵 HTML5 Audio Player</h1>
+
+        <p>Click play to listen to the audio track (Loop Enabled)</p>
+
+        
+
+        <audio controls loop muted>
+
+            <source src="audio/music.mp3" type="audio/mpeg">
+
+            <source src="audio/music.ogg" type="audio/ogg">
+
+            Your browser does not support the audio element.
+
+        </audio>
+
+        
+
+        <p><small>Note: Autoplay is muted by default in modern browsers.</small></p>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Deetya/593/E</title>
+
+    <style>
+
+        body {
+
+            font-family: sans-serif;
+
+            text-align: center;
+
+            background-color: #ffeaa7;
+
+            padding: 20px;
+
+        }
+
+        
+
+        h1 {
+
+            color: #d63031;
+
+        }
+
+        
+
+        .map-wrapper {
+
+            background-color: white;
+
+            padding: 20px;
+
+            border: 2px dashed #d63031;
+
+            display: inline-block;
+
+            margin-top: 20px;
+
+            border-radius: 10px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Interactive Image Map Navigation</h1>
+
+    <p>Click on the specific areas in the image below to navigate.</p>
+
+    
+
+    <div class="map-wrapper">
+
+        <!-- Image source assumed to be a workspace or menu bar image -->
+
+        <img src="images/workspace.jpg" alt="Workspace Navigation" usemap="#navmap" width="500" height="350">
+
+        
+
+        <map name="navmap">
+
+            <!-- Rectangle area for Google -->
+
+            <area shape="rect" coords="34,44,270,350" alt="Laptop" href="https://www.google.com" target="_blank" title="Go to Google">
+
+            
+
+            <!-- Rectangle area for Local Page -->
+
+            <area shape="rect" coords="290,172,333,250" alt="Phone" href="SOP2.html" title="Go to SOP2 Page">
+
+            
+
+            <!-- Circle area for Board Website -->
+
+            <area shape="circle" coords="337,300,44" alt="Coffee" href="https://mahahsscboard.in" target="_blank" title="Go to Maharashtra Board">
+
+        </map>
+
+    </div>
+
+    
+
+    <p><strong>Note:</strong> Coordinates correspond to the Laptop, Phone, and Coffee cup in the image.</p>
+
+</body>
+
+</html>

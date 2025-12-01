@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deetya/593/E</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+        
+        .iframe-section {
+            margin: 25px 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .iframe-section h2 {
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+        
+        iframe {
+            border: 2px solid #bdc3c7;
+            border-radius: 5px;
+            display: block;
+            margin: 10px 0;
+        }
+        
+        .description {
+            color: #555;
+            font-size: 14px;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>HTML iframes Demonstration</h1>
+        <p class="subtitle">Embedding external and local content within web pages</p>
+        
+        <div class="iframe-section">
+            <h2>1. Embedding a Local HTML File</h2>
+            <iframe src="embedded-page.html" width="100%" height="250"></iframe>
+            <div class="description">
+                <strong>Description:</strong> This iframe displays a local HTML file. You can embed any HTML page from your own website.
+            </div>
+        </div>
+        
+        <div class="iframe-section">
+            <h2>2. Embedding a Website</h2>
+            <iframe src="https://www.mkscollege.edu.in" width="100%" height="400"></iframe>
+            <div class="description">
+                <strong>Description:</strong> This iframe embeds the MKS College website. Note that some websites may prevent embedding using X-Frame-Options.
+            </div>
+        </div>
+        
+        <div class="iframe-section">
+            <h2>3. Embedding a YouTube Video</h2>
+            <iframe width="100%" height="400" 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+            <div class="description">
+                <strong>Description:</strong> YouTube videos can be easily embedded using iframes with the embed URL format.
+            </div>
+        </div>
+        
+        <div class="iframe-section">
+            <h2>4. Multiple iframes with Different Sizes</h2>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <iframe src="page1.html" width="45%" height="200"></iframe>
+                <iframe src="page2.html" width="45%" height="200"></iframe>
+            </div>
+            <div class="description">
+                <strong>Description:</strong> Multiple iframes can be displayed side by side using CSS flexbox or grid layouts.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
